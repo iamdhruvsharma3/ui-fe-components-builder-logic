@@ -1,0 +1,42 @@
+{
+  "name": "ui-fe-components-builder-logic",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "datagrid-component",
+    "file-uploader-component",
+    "image-carousel-component-logic",
+    "pagination-component-logic",
+    "stopwatch-component",
+    "typeahead-searchbar-component"
+  ],
+  "scripts": {
+    "dev:datagrid": "npm run dev -w datagrid-component",
+    "dev:file-uploader": "npm run dev -w file-uploader-component",
+    "dev:carousel": "npm run dev -w image-carousel-component-logic",
+    "dev:pagination": "npm run dev -w pagination-component-logic",
+    "dev:stopwatch": "npm run dev -w stopwatch-component",
+    "dev:typeahead": "npm run dev -w typeahead-searchbar-component",
+    "build:all": "npm run build --workspaces",
+    "lint:all": "npm run lint --workspaces",
+    "clean": "rm -rf node_modules && rm -rf */node_modules"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.7.0",
+    "eslint": "^9.32.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.3.0",
+    "vite": "^7.0.6"
+  }
+}
+
